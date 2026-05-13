@@ -1,0 +1,392 @@
+{% extends "base.html" %}
+
+{% block content %}
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Lumi Beauty Studio">
+    <span class="brand-mark">L</span>
+    <span>Lumi Beauty Studio</span>
+  </a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+    <span class="menu-toggle-lines" aria-hidden="true"></span>
+    <span>Меню</span>
+  </button>
+  <nav id="site-nav" class="nav" aria-label="Основная навигация">
+    <a href="#services">Услуги</a>
+    <a href="#prices">Цены</a>
+    <a href="#masters">Мастера</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <a class="header-cta" href="#booking">Записаться</a>
+</header>
+
+<section id="top" class="hero section">
+  <div class="hero-copy">
+    <p class="eyebrow">Премиальная студия красоты в центре Казани</p>
+    <h1>Lumi Beauty Studio</h1>
+    <p class="lead">
+      Камерная студия для бровей, ресниц, макияжа и экспресс-ухода: спокойная
+      запись, аккуратная консультация и результат, который не спорит с вашим лицом.
+    </p>
+    <div class="hero-actions">
+      <a class="button" href="#booking">Оставить заявку</a>
+      <a class="button button-secondary" href="#services">Посмотреть услуги</a>
+    </div>
+    <div class="hero-proof" aria-label="Ключевые факты о студии">
+      <span>Стерильные инструменты</span>
+      <span>Материалы Thuya, Bronsun, Nikk Mole</span>
+      <span>Ответ администратора в рабочее время</span>
+    </div>
+  </div>
+  <aside class="hero-visual" aria-label="Атмосфера Lumi Beauty Studio">
+    <div class="hero-image-card">
+      <img
+        class="editorial-still editorial-still-main"
+        src="https://images.unsplash.com/photo-1760862652442-e8ff7ebdd2f8?auto=format&fit=crop&w=980&q=82"
+        alt="Полка с косметикой и уходовыми средствами в спокойном салонном интерьере"
+        loading="eager"
+      >
+      <div class="floating-note">
+        <strong>4 свободных окна</strong>
+        <span>на этой неделе</span>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <strong>4.9</strong>
+        <span>средняя оценка</span>
+      </div>
+      <div>
+        <strong>40 сек</strong>
+        <span>заявка на запись</span>
+      </div>
+      <div>
+        <strong>7 мин</strong>
+        <span>от метро</span>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<section id="services" class="section">
+  <div class="section-heading section-heading-row">
+    <div>
+    <p class="eyebrow">Услуги</p>
+    <h2>Основные процедуры для аккуратного образа каждый день</h2>
+    </div>
+    <p>
+      Мы не обещаем мгновенных чудес. Вместо этого аккуратно подбираем форму,
+      оттенок и уход под лицо, ритм жизни и ближайшие планы клиента.
+    </p>
+  </div>
+  <div class="cards cards-3">
+    <article class="card service-card service-card-featured">
+      <span class="card-meta">60-75 минут</span>
+      <h3>Архитектура бровей</h3>
+      <p>Форма, окрашивание и укладка с учетом роста волосков и привычного макияжа.</p>
+      <small>Самая частая первая запись в студии.</small>
+    </article>
+    <article class="card service-card">
+      <span class="card-meta">50 минут</span>
+      <h3>Ламинирование ресниц</h3>
+      <p>Мягкий изгиб, окрашивание и питание для выразительного взгляда без наращивания.</p>
+    </article>
+    <article class="card service-card">
+      <span class="card-meta">90 минут</span>
+      <h3>Дневной макияж</h3>
+      <p>Стойкий, свежий образ для съемки, деловой встречи или спокойного события.</p>
+    </article>
+    <article class="card service-card">
+      <span class="card-meta">35 минут</span>
+      <h3>Экспресс-уход Glow</h3>
+      <p>Очищение, массаж и маска, когда коже нужен ухоженный вид без долгого визита.</p>
+    </article>
+    <article class="card service-card">
+      <span class="card-meta">45 минут</span>
+      <h3>Коррекция и окрашивание</h3>
+      <p>Поддерживающий визит между основными процедурами, чтобы форма оставалась чистой.</p>
+    </article>
+    <article class="card service-card">
+      <span class="card-meta">120 минут</span>
+      <h3>Образ для события</h3>
+      <p>Макияж, брови и легкая укладка для выпускного, ужина, фотосессии или регистрации.</p>
+    </article>
+  </div>
+  <div class="section-note">
+    <strong>Для первого визита</strong>
+    <span>Если не уверены в услуге, выберите архитектуру бровей или Glow-уход: мастер спокойно уточнит задачу на консультации.</span>
+  </div>
+</section>
+
+<section id="prices" class="section muted-section">
+  <div class="price-layout">
+    <div class="section-heading">
+      <p class="eyebrow">Прайс</p>
+      <h2>Прозрачные цены без навязанных пакетов</h2>
+      <p>Финальная стоимость не меняется без согласования: мастер заранее объясняет состав процедуры и уход.</p>
+    </div>
+    <div class="price-list">
+      <div class="price-row">
+        <span>Архитектура бровей + окрашивание</span>
+        <strong>2 400 ₽</strong>
+      </div>
+      <div class="price-row">
+        <span>Ламинирование ресниц с уходом</span>
+        <strong>3 200 ₽</strong>
+      </div>
+      <div class="price-row">
+        <span>Дневной макияж</span>
+        <strong>4 500 ₽</strong>
+      </div>
+      <div class="price-row">
+        <span>Вечерний образ с ресничными пучками</span>
+        <strong>6 800 ₽</strong>
+      </div>
+      <div class="price-row">
+        <span>Экспресс-уход Glow</span>
+        <strong>3 900 ₽</strong>
+      </div>
+      <div class="price-row">
+        <span>Комплекс "Брови + ресницы"</span>
+        <strong>4 900 ₽</strong>
+      </div>
+      <div class="price-note">
+        <strong>После процедуры</strong>
+        <span>Мастер дает короткую памятку по уходу и срокам повторного визита.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="masters" class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Мастера</p>
+    <h2>Специалисты, к которым возвращаются за спокойным результатом</h2>
+  </div>
+  <div class="cards cards-3">
+    <article class="card master-card">
+      <div class="avatar">АК</div>
+      <h3>Алина Каримова</h3>
+      <p>Ведущий brow-мастер. Работает с асимметрией, мягким окрашиванием и натуральной укладкой.</p>
+      <dl class="master-details">
+        <div><dt>Опыт</dt><dd>6 лет</dd></div>
+        <div><dt>Стиль</dt><dd>натуральная форма без перегруза</dd></div>
+        <div><dt>Ближайшие окна</dt><dd>вт, чт после 16:00</dd></div>
+      </dl>
+    </article>
+    <article class="card master-card">
+      <div class="avatar">МС</div>
+      <h3>Мария Соколова</h3>
+      <p>Визажист и стилист по образам. Любит стойкий макияж, который выглядит живым при дневном свете.</p>
+      <dl class="master-details">
+        <div><dt>Фокус</dt><dd>съемки, события, деловые образы</dd></div>
+        <div><dt>Любит</dt><dd>натуральную кожу и мягкую графику</dd></div>
+        <div><dt>Запись</dt><dd>лучше за 3-5 дней</dd></div>
+      </dl>
+    </article>
+    <article class="card master-card">
+      <div class="avatar">ЕН</div>
+      <h3>Екатерина Нуриева</h3>
+      <p>Специалист по ресницам и экспресс-уходу. Внимательна к чувствительной коже и глазам.</p>
+      <dl class="master-details">
+        <div><dt>Процедуры</dt><dd>ламинирование, окрашивание, Glow-уход</dd></div>
+        <div><dt>Подход</dt><dd>деликатные составы и подробный aftercare</dd></div>
+        <div><dt>Окна</dt><dd>ср, сб до 15:00</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section id="gallery" class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Атмосфера</p>
+    <h2>Чистый кабинет, мягкий свет и рабочее место без лишнего шума</h2>
+  </div>
+  <div class="gallery-grid" aria-label="Атмосфера студии в редакционной подаче">
+    <div class="gallery-block gallery-photo tall">
+      <img
+        src="https://images.unsplash.com/photo-1622799336313-e0cf42fc6180?auto=format&fit=crop&w=760&q=80"
+        alt="Косметика и инструменты для макияжа на рабочей поверхности"
+        loading="lazy"
+      >
+      <span>Зона макияжа</span>
+      <small>мягкий фронтальный свет</small>
+    </div>
+    <div class="gallery-block gallery-swatch">
+      <img
+        src="https://images.unsplash.com/photo-1608979048467-6194dabc6a3d?auto=format&fit=crop&w=640&q=80"
+        alt="Минималистичные косметические средства в теплой светлой гамме"
+        loading="lazy"
+      >
+      <span>Материалы и оттенки</span>
+      <small>подбор цвета до процедуры</small>
+    </div>
+    <div class="gallery-block gallery-note">
+      <span>Место для консультации</span>
+      <small>5 минут на форму, пожелания и ограничения</small>
+    </div>
+    <div class="gallery-block gallery-photo wide">
+      <img
+        src="https://images.unsplash.com/photo-1723663123120-6d47b4fac665?auto=format&fit=crop&w=920&q=80"
+        alt="Уходовые средства на полке в чистом салонном пространстве"
+        loading="lazy"
+      >
+      <span>Кабинет бровей и ресниц</span>
+      <small>одноразовые расходники и чистая рабочая зона</small>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="section">
+  <div class="section-heading">
+    <p class="eyebrow">Отзывы</p>
+    <h2>Клиенты ценят понятную запись и аккуратный результат</h2>
+  </div>
+  <div class="cards cards-3">
+    <article class="card review-card">
+      <p>"Понравилось, что мастер сначала показала форму карандашом и только потом начала коррекцию. Брови не стали темными, все очень деликатно."</p>
+      <div class="review-meta">
+        <strong>Регина, 31</strong>
+        <span>архитектура бровей · март</span>
+      </div>
+    </article>
+    <article class="card review-card">
+      <p>"Записывалась на макияж перед съемкой. Образ выдержал весь день, кожа выглядела свежей, без ощущения плотной маски."</p>
+      <div class="review-meta">
+        <strong>Ольга, 28</strong>
+        <span>макияж для съемки · апрель</span>
+      </div>
+    </article>
+    <article class="card review-card">
+      <p>"После ламинирования ресниц глаза не щипало, мастер подробно объяснила уход на первые сутки. Вернусь на повтор."</p>
+      <div class="review-meta">
+        <strong>Дина, 36</strong>
+        <span>ламинирование ресниц · май</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="faq" class="section muted-section">
+  <div class="faq-layout">
+    <aside class="faq-side-card">
+      <p class="eyebrow">Первый визит</p>
+      <h2>Перед процедурой достаточно пары деталей</h2>
+      <p>Сообщите администратору, если у вас есть аллергии, чувствительность глаз или важное событие в ближайшие сутки.</p>
+      <span>Так мастер заранее подберет составы и заложит нужное время.</span>
+    </aside>
+    <div class="faq-list">
+      <details>
+        <summary>Как быстро подтверждают заявку?</summary>
+        <p>Обычно администратор отвечает в течение 20-40 минут в рабочее время и уточняет свободные окна вручную.</p>
+      </details>
+      <details>
+        <summary>Можно ли прийти без макияжа?</summary>
+        <p>Да, для бровей, ресниц и ухода лучше прийти без плотного макияжа в зоне процедуры.</p>
+      </details>
+      <details>
+        <summary>Есть ли предоплата?</summary>
+        <p>Для обычных процедур предоплата не нужна. Для образов на событие администратор может попросить предоплату после согласования времени.</p>
+      </details>
+      <details>
+        <summary>Что делать, если я опаздываю?</summary>
+        <p>Напишите администратору как можно раньше. При опоздании больше 15 минут услугу могут сократить или перенести.</p>
+      </details>
+      <details>
+        <summary>Можно ли выбрать конкретного мастера?</summary>
+        <p>Да, укажите имя мастера в комментарии к заявке. Мы предложим ближайшие свободные окна.</p>
+      </details>
+      <details>
+        <summary>Стерилизуются ли инструменты?</summary>
+        <p>Многоразовые инструменты проходят обработку по регламенту, расходники для процедур используются индивидуально.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="section booking">
+  <div class="booking-copy">
+    <p class="eyebrow">Запись</p>
+    <h2>Оставьте заявку, мы подтвердим время вручную</h2>
+    <p>
+      Укажите удобный день и услугу. Администратор проверит расписание и ответит
+      по телефону. Эта форма не подтверждает запись автоматически.
+    </p>
+    <div class="booking-note">
+      <strong>Что происходит после заявки</strong>
+      <span>Мы проверяем окна мастеров, уточняем детали и подтверждаем запись лично.</span>
+    </div>
+  </div>
+  <form id="booking-form" action="/booking" method="post">
+    <div
+      id="booking-feedback"
+      class="form-message{% if success_message %} form-message-success{% elif errors %} form-message-error{% endif %}"
+      role="{% if errors %}alert{% else %}status{% endif %}"
+      {% if not success_message and not errors %}hidden{% endif %}
+    >
+      {% if success_message %}
+      {{ success_message }}
+      {% elif errors %}
+      Проверьте поля формы. Заявка не отправлена, пока обязательные данные не заполнены корректно.
+      {% endif %}
+    </div>
+    <label>
+      Имя
+      <input name="name" type="text" autocomplete="name" value="{{ form_data.get('name', '') }}" required>
+      <span class="field-error" data-error-for="name">{{ errors.get("name", "") }}</span>
+    </label>
+    <label>
+      Телефон
+      <input name="phone" type="text" autocomplete="tel" placeholder="Например: +7 999 123-45-67" value="{{ form_data.get('phone', '') }}" required>
+      <span class="field-error" data-error-for="phone">{{ errors.get("phone", "") }}</span>
+    </label>
+    <label>
+      Услуга
+      <select name="service" required>
+        <option value="">Выберите услугу</option>
+        <option {% if form_data.get("service") == "Архитектура бровей" %}selected{% endif %}>Архитектура бровей</option>
+        <option {% if form_data.get("service") == "Ламинирование ресниц" %}selected{% endif %}>Ламинирование ресниц</option>
+        <option {% if form_data.get("service") == "Дневной макияж" %}selected{% endif %}>Дневной макияж</option>
+        <option {% if form_data.get("service") == "Экспресс-уход Glow" %}selected{% endif %}>Экспресс-уход Glow</option>
+        <option {% if form_data.get("service") == "Образ для события" %}selected{% endif %}>Образ для события</option>
+      </select>
+      <span class="field-error" data-error-for="service">{{ errors.get("service", "") }}</span>
+    </label>
+    <label>
+      Желаемая дата
+      <input name="date" type="text" placeholder="Например: 18 мая, после 16:00" value="{{ form_data.get('date', '') }}" required>
+      <span class="field-error" data-error-for="date">{{ errors.get("date", "") }}</span>
+    </label>
+    <label>
+      Комментарий
+      <textarea name="comment" rows="4" placeholder="Например: хочу к Алине, нужна мягкая форма бровей">{{ form_data.get("comment", "") }}</textarea>
+    </label>
+    <button type="submit">Отправить заявку</button>
+    <p class="form-privacy">Данные нужны только для связи по записи. Мы не передаем контакты третьим лицам.</p>
+  </form>
+</section>
+
+<footer id="contacts" class="footer section">
+  <div class="footer-copy">
+    <p class="eyebrow">Контакты</p>
+    <h2>Lumi Beauty Studio</h2>
+    <p>Казань, ул. Пушкина, 18, вход со двора, 2 этаж.</p>
+    <p>Ежедневно с 10:00 до 21:00, запись только по предварительному подтверждению.</p>
+    <p class="footer-note">Если вы впервые у нас, приходите за 5 минут до записи: администратор встретит и поможет с анкетой.</p>
+  </div>
+  <div class="footer-contact-panel">
+    <div class="map-card" aria-label="Схема прохода до Lumi Beauty Studio">
+      <span class="map-pin">L</span>
+      <strong>ул. Пушкина, 18</strong>
+      <small>вход со двора, 2 этаж, домофон 18</small>
+    </div>
+    <address class="contact-list">
+      <a href="tel:+78432045518">+7 843 204-55-18</a>
+      <a href="https://instagram.com/lumi.beauty.kzn">Instagram</a>
+      <a href="https://t.me/lumi_beauty_kzn">Telegram</a>
+    </address>
+    <p class="route-note">Как пройти: от метро Площадь Тукая идите по Пушкина до арки рядом с кофейней, во дворе поверните направо.</p>
+  </div>
+</footer>
+{% endblock %}
